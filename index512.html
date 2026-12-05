@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Математические игры для 2 класса: урок, олимпиада, турнир и ходилка «Путь героя».">
+  <title>Звёздный турнир героев</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Russo+One&display=swap">
+  <style>
+    :root {
+      --background: #eef1f9;
+      --dot: #cdd5e9;
+      --ink: #141b34;
+      --muted: #4d5878;
+      --focus: #e29b12;
+      --display: "Russo One", "Arial Black", system-ui, sans-serif;
+      --body: "Nunito", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--background);
+      background-image: radial-gradient(var(--dot) 1.35px, transparent 1.6px);
+      background-size: 18px 18px;
+      font: 800 17px/1.48 var(--body);
+    }
+
+    main {
+      width: min(940px, calc(100% - 44px));
+      margin: 0 auto;
+      padding: clamp(24px, 4vw, 48px) 0 42px;
+    }
+
+    h1 {
+      display: flex;
+      align-items: baseline;
+      gap: .28em;
+      margin: 0;
+      font: 400 clamp(1.65rem, 5vw, 3.05rem)/1.13 var(--display);
+      text-wrap: balance;
+    }
+
+    p { margin: 0; color: var(--muted); }
+    .intro { margin-top: 16px; }
+
+    nav {
+      display: grid;
+      gap: clamp(15px, 2.8vw, 22px);
+      margin-top: 23px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: clamp(11px, 2.3vw, 19px);
+      min-height: 85px;
+      padding: clamp(12px, 2vw, 19px) clamp(13px, 2.4vw, 21px);
+      border: 3px solid var(--ink);
+      border-radius: 18px;
+      box-shadow: 5px 6px 0 var(--ink);
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .card:hover { filter: brightness(1.08); }
+    .card:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+
+    .icon {
+      flex: 0 0 1.24em;
+      font-size: clamp(1.6rem, 4vw, 2.35rem);
+      line-height: 1;
+      text-align: center;
+    }
+
+    .card strong {
+      display: block;
+      font: 400 clamp(1rem, 2.4vw, 1.44rem)/1.2 var(--display);
+    }
+
+    .card small {
+      display: block;
+      margin-top: 3px;
+      font-size: clamp(.85rem, 1.7vw, 1.01rem);
+      line-height: 1.35;
+    }
+
+    .lesson { background: #3555a1; }
+    .olympiad { background: #956707; }
+    .tournament { background: #553bca; }
+    .expedition { background: #215346; }
+    .note { margin-top: 19px; font-size: .9rem; }
+
+    @media (max-width: 380px) {
+      main { width: calc(100% - 32px); }
+      .card { border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1><span aria-hidden="true">🏆</span><span>Звёздный турнир героев</span></h1>
+    <p class="intro">Математика для 2 класса: футбол, динозавры, супергерои и космос. Выберите игру.</p>
+
+    <nav aria-label="Игры по математике">
+      <a class="card lesson" href="turnir-urok.html">
+        <span class="icon" aria-hidden="true">🚀</span>
+        <span><strong>Урок</strong><small>Магический квадрат, порядок действий, Маска 2.0, Перехват, деление</small></span>
+      </a>
+      <a class="card olympiad" href="turnir-olimpiada-i-stolbik.html">
+        <span class="icon" aria-hidden="true">🗺️</span>
+        <span><strong>Олимпиада и столбик</strong><small>Карта приключений: 10 островов олимпиадных задач, умножение в столбик</small></span>
+      </a>
+      <a class="card tournament" href="turnir-polnaya.html">
+        <span class="icon" aria-hidden="true">⭐</span>
+        <span><strong>Вся игра целиком</strong><small>Все разделы в одном месте</small></span>
+      </a>
+      <a class="card expedition" href="atlas-priklyucheniy.html">
+        <span class="icon" aria-hidden="true">🧭</span>
+        <span><strong>Путь героя</strong><small>Математическая ходилка с кубиком</small></span>
+      </a>
+    </nav>
+
+    <p class="note">Прогресс сохраняется в браузере. В журнале ходилки учитель может скачать результаты или отправить их в Google Таблицу.</p>
+  </main>
+</body>
+</html>
